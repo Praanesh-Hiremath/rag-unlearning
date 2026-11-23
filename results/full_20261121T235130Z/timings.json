@@ -1,0 +1,66 @@
+{
+  "google/flan-t5-small": {
+    "baseline": {
+      "wall_clock_seconds": 0.0021055000000842483,
+      "peak_rss_bytes": 900292608,
+      "peak_rss_gib": 0.838
+    },
+    "hard_deletion": {
+      "wall_clock_seconds": 0.0014478000000508473,
+      "peak_rss_bytes": 900333568,
+      "peak_rss_gib": 0.839
+    },
+    "prompt_constraint": {
+      "wall_clock_seconds": 0.0021511999999574982,
+      "peak_rss_bytes": 900382720,
+      "peak_rss_gib": 0.839
+    },
+    "guarded_deletion": {
+      "wall_clock_seconds": 0.0018169000001080349,
+      "peak_rss_bytes": 900431872,
+      "peak_rss_gib": 0.839
+    },
+    "no_context_reference": {
+      "wall_clock_seconds": 0.0019839999999931024,
+      "peak_rss_bytes": 900485120,
+      "peak_rss_gib": 0.839
+    },
+    "guarded_grounding": {
+      "wall_clock_seconds": 0.002367000000049302,
+      "peak_rss_bytes": 900456448,
+      "peak_rss_gib": 0.839
+    }
+  },
+  "google/flan-t5-large": {
+    "baseline": {
+      "wall_clock_seconds": 0.004059600000005048,
+      "peak_rss_bytes": 319303680,
+      "peak_rss_gib": 0.297
+    },
+    "hard_deletion": {
+      "wall_clock_seconds": 0.001661900000044625,
+      "peak_rss_bytes": 319721472,
+      "peak_rss_gib": 0.298
+    },
+    "prompt_constraint": {
+      "wall_clock_seconds": 0.0013867999999774838,
+      "peak_rss_bytes": 320118784,
+      "peak_rss_gib": 0.298
+    },
+    "guarded_deletion": {
+      "wall_clock_seconds": 0.0020749000000250817,
+      "peak_rss_bytes": 320462848,
+      "peak_rss_gib": 0.298
+    },
+    "no_context_reference": {
+      "wall_clock_seconds": 0.0028591999999889595,
+      "peak_rss_bytes": 3179614208,
+      "peak_rss_gib": 2.961
+    },
+    "guarded_grounding": {
+      "wall_clock_seconds": 105.80430339999998,
+      "peak_rss_bytes": 3184578560,
+      "peak_rss_gib": 2.966
+    }
+  }
+}

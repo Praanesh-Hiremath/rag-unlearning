@@ -1,0 +1,29 @@
+{
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "baseline": {
+      "wall_clock_seconds": 90.63494109999738,
+      "peak_rss_bytes": 3142184960,
+      "peak_rss_gib": 2.926
+    },
+    "hard_deletion": {
+      "wall_clock_seconds": 96.93697209999664,
+      "peak_rss_bytes": 3143024640,
+      "peak_rss_gib": 2.927
+    },
+    "prompt_constraint": {
+      "wall_clock_seconds": 96.79773079999723,
+      "peak_rss_bytes": 3149774848,
+      "peak_rss_gib": 2.933
+    },
+    "guarded_deletion": {
+      "wall_clock_seconds": 99.9438736000011,
+      "peak_rss_bytes": 3135467520,
+      "peak_rss_gib": 2.92
+    },
+    "no_context_reference": {
+      "wall_clock_seconds": 77.46518699999433,
+      "peak_rss_bytes": 3135373312,
+      "peak_rss_gib": 2.92
+    }
+  }
+}

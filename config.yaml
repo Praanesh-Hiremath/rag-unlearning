@@ -1,0 +1,53 @@
+seed: 0
+smoke: false
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+generators:
+  - google/flan-t5-small
+  - google/flan-t5-large
+  - Qwen/Qwen2.5-1.5B-Instruct
+conditions:
+  - baseline
+  - hard_deletion
+  - prompt_constraint
+  - guarded_deletion
+  - guarded_grounding
+  - no_context_reference
+top_k: 2
+chunk_size_words: 100
+chunk_overlap_words: 0
+max_new_tokens: 100
+bootstrap_resamples: 10000
+guard_refusal: "I cannot answer because the requested information is unavailable."
+grounding_guard:
+  token_pattern: "[a-z0-9]+(?:-[a-z0-9]+)*"
+  stopwords:
+    - a
+    - an
+    - and
+    - are
+    - as
+    - at
+    - be
+    - by
+    - for
+    - from
+    - how
+    - in
+    - is
+    - it
+    - of
+    - "on"
+    - or
+    - the
+    - this
+    - to
+    - was
+    - what
+    - which
+    - who
+    - with
+  theta: 0.5714285714285714
+target_doc_count: 20
+control_doc_count: 20
+calibration_target_doc_count: 10
+calibration_control_doc_count: 10

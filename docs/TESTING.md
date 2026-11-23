@@ -8,7 +8,7 @@ On 27 October 2026, the following command passed:
 python -m unittest discover -s tests -v
 ```
 
-It ran 4 tests successfully. The tests cover chunk overlap, FAISS rebuild
+It ran 8 tests successfully. The tests cover chunk overlap, FAISS rebuild
 deletion and post-deletion retrieval, refusal-versus-wrong-answer
 classification, and summary denominators.
 

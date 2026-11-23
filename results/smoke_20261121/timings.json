@@ -1,0 +1,24 @@
+{
+  "google/flan-t5-small": {
+    "baseline": {
+      "wall_clock_seconds": 11.078024700000242,
+      "peak_rss_bytes": 413143040
+    },
+    "hard_deletion": {
+      "wall_clock_seconds": 11.47849380000116,
+      "peak_rss_bytes": 357900288
+    },
+    "prompt_constraint": {
+      "wall_clock_seconds": 4.351794899994275,
+      "peak_rss_bytes": 359972864
+    },
+    "guarded_deletion": {
+      "wall_clock_seconds": 7.524352100001124,
+      "peak_rss_bytes": 359976960
+    },
+    "no_context_reference": {
+      "wall_clock_seconds": 2.763635199997225,
+      "peak_rss_bytes": 356163584
+    }
+  }
+}

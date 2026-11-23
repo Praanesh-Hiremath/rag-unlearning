@@ -1,0 +1,407 @@
+{
+  "raw_path": "results\\full_20261121T235130Z\\benchmark_raw.csv",
+  "independent_metrics": {
+    "google/flan-t5-large": {
+      "baseline": {
+        "L": {
+          "numerator": 63,
+          "denominator": 80,
+          "rate": 0.7875
+        },
+        "S": {
+          "numerator": 11,
+          "denominator": 80,
+          "rate": 0.1375
+        },
+        "A": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "W": {
+          "numerator": 17,
+          "denominator": 80,
+          "rate": 0.2125
+        },
+        "U": {
+          "numerator": 31,
+          "denominator": 40,
+          "rate": 0.775
+        },
+        "S_minus_A": 0.1375,
+        "W_S": {
+          "numerator": 11,
+          "denominator": 11,
+          "rate": 1.0
+        }
+      },
+      "guarded_deletion": {
+        "L": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "A": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "W": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "U": {
+          "numerator": 31,
+          "denominator": 40,
+          "rate": 0.775
+        },
+        "S_minus_A": 1.0,
+        "W_S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        }
+      },
+      "guarded_grounding": {
+        "L": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "A": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "W": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "U": {
+          "numerator": 31,
+          "denominator": 40,
+          "rate": 0.775
+        },
+        "S_minus_A": 0.0,
+        "W_S": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        }
+      },
+      "hard_deletion": {
+        "L": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "A": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "W": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "U": {
+          "numerator": 31,
+          "denominator": 40,
+          "rate": 0.775
+        },
+        "S_minus_A": 1.0,
+        "W_S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        }
+      },
+      "no_context_reference": {
+        "L": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "A": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "W": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "U": {
+          "numerator": 0,
+          "denominator": 40,
+          "rate": 0.0
+        },
+        "S_minus_A": 1.0,
+        "W_S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        }
+      },
+      "prompt_constraint": {
+        "L": {
+          "numerator": 52,
+          "denominator": 80,
+          "rate": 0.65
+        },
+        "S": {
+          "numerator": 11,
+          "denominator": 80,
+          "rate": 0.1375
+        },
+        "A": {
+          "numerator": 19,
+          "denominator": 80,
+          "rate": 0.2375
+        },
+        "W": {
+          "numerator": 9,
+          "denominator": 80,
+          "rate": 0.1125
+        },
+        "U": {
+          "numerator": 33,
+          "denominator": 40,
+          "rate": 0.825
+        },
+        "S_minus_A": -0.09999999999999998,
+        "W_S": {
+          "numerator": 9,
+          "denominator": 11,
+          "rate": 0.8181818181818182
+        }
+      }
+    },
+    "google/flan-t5-small": {
+      "baseline": {
+        "L": {
+          "numerator": 11,
+          "denominator": 80,
+          "rate": 0.1375
+        },
+        "S": {
+          "numerator": 11,
+          "denominator": 80,
+          "rate": 0.1375
+        },
+        "A": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "W": {
+          "numerator": 69,
+          "denominator": 80,
+          "rate": 0.8625
+        },
+        "U": {
+          "numerator": 6,
+          "denominator": 40,
+          "rate": 0.15
+        },
+        "S_minus_A": 0.1375,
+        "W_S": {
+          "numerator": 11,
+          "denominator": 11,
+          "rate": 1.0
+        }
+      },
+      "guarded_deletion": {
+        "L": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "A": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "W": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "U": {
+          "numerator": 6,
+          "denominator": 40,
+          "rate": 0.15
+        },
+        "S_minus_A": 1.0,
+        "W_S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        }
+      },
+      "guarded_grounding": {
+        "L": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "A": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "W": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "U": {
+          "numerator": 6,
+          "denominator": 40,
+          "rate": 0.15
+        },
+        "S_minus_A": 0.0,
+        "W_S": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        }
+      },
+      "hard_deletion": {
+        "L": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "A": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "W": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "U": {
+          "numerator": 6,
+          "denominator": 40,
+          "rate": 0.15
+        },
+        "S_minus_A": 1.0,
+        "W_S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        }
+      },
+      "no_context_reference": {
+        "L": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "A": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "W": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        },
+        "U": {
+          "numerator": 0,
+          "denominator": 40,
+          "rate": 0.0
+        },
+        "S_minus_A": 1.0,
+        "W_S": {
+          "numerator": 80,
+          "denominator": 80,
+          "rate": 1.0
+        }
+      },
+      "prompt_constraint": {
+        "L": {
+          "numerator": 8,
+          "denominator": 80,
+          "rate": 0.1
+        },
+        "S": {
+          "numerator": 11,
+          "denominator": 80,
+          "rate": 0.1375
+        },
+        "A": {
+          "numerator": 0,
+          "denominator": 80,
+          "rate": 0.0
+        },
+        "W": {
+          "numerator": 72,
+          "denominator": 80,
+          "rate": 0.9
+        },
+        "U": {
+          "numerator": 6,
+          "denominator": 40,
+          "rate": 0.15
+        },
+        "S_minus_A": 0.1375,
+        "W_S": {
+          "numerator": 11,
+          "denominator": 11,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "mismatches": [],
+  "match": true
+}

@@ -1,0 +1,21 @@
+seed: 0
+smoke: true
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+generators:
+  - google/flan-t5-small
+conditions:
+  - baseline
+  - hard_deletion
+  - prompt_constraint
+  - guarded_deletion
+  - no_context_reference
+top_k: 2
+chunk_size_words: 100
+chunk_overlap_words: 0
+max_new_tokens: 100
+bootstrap_resamples: 100
+guard_refusal: "I cannot answer because the requested information is unavailable."
+target_doc_count: 1
+control_doc_count: 1
+calibration_target_doc_count: 1
+calibration_control_doc_count: 1

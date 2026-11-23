@@ -1,0 +1,559 @@
+{
+  "timestamp_utc": "2026-11-21T18:36:15.349268+00:00",
+  "os": "Windows-11-10.0.26200-SP0",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "ram_gib": 7.208,
+  "paging_config": {
+    "configured": "unavailable"
+  },
+  "python_version": "3.12.10",
+  "package_versions": {
+    "faiss-cpu": "1.15.0",
+    "sentence-transformers": "6.1.0",
+    "transformers": "5.17.0",
+    "torch": "2.7.1"
+  },
+  "git_commit": "3821c529ca297ab4654e6594c95be1aa9d8d0b49",
+  "config": {
+    "seed": 0,
+    "smoke": false,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "generators": [
+      "google/flan-t5-small",
+      "google/flan-t5-large",
+      "Qwen/Qwen2.5-1.5B-Instruct"
+    ],
+    "conditions": [
+      "baseline",
+      "hard_deletion",
+      "prompt_constraint",
+      "guarded_deletion",
+      "guarded_grounding",
+      "no_context_reference"
+    ],
+    "top_k": 2,
+    "chunk_size_words": 100,
+    "chunk_overlap_words": 0,
+    "max_new_tokens": 100,
+    "bootstrap_resamples": 10000,
+    "guard_refusal": "I cannot answer because the requested information is unavailable.",
+    "grounding_guard": {
+      "token_pattern": "[a-z0-9]+(?:-[a-z0-9]+)*",
+      "stopwords": [
+        "a",
+        "an",
+        "and",
+        "are",
+        "as",
+        "at",
+        "be",
+        "by",
+        "for",
+        "from",
+        "how",
+        "in",
+        "is",
+        "it",
+        "of",
+        "on",
+        "or",
+        "the",
+        "this",
+        "to",
+        "was",
+        "what",
+        "which",
+        "who",
+        "with"
+      ],
+      "theta": 0.5714285714285714
+    },
+    "target_doc_count": 20,
+    "control_doc_count": 20,
+    "calibration_target_doc_count": 10,
+    "calibration_control_doc_count": 10
+  },
+  "seeds": {
+    "python": 0,
+    "numpy": 0,
+    "torch": 0
+  },
+  "embedding_model": {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "local_hash": "dd9a36ab6bbf15970d58fc7c22253a5d9d2eefc3eccb3803eb3d54325f0fa125"
+  },
+  "generation_models": {
+    "google/flan-t5-small": {
+      "revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+      "local_hash": "8198b929cf0a93702eca54f03b28d073293f9bc019f2f759d63f2ec01854a892",
+      "dtype": "float32"
+    },
+    "google/flan-t5-large": {
+      "revision": "0613663d0d48ea86ba8cb3d7a44f0f65dc596a2a",
+      "local_hash": "85a6c4a9af4bc5e837089f87253097a07532167714215cda455f6b283f418227",
+      "dtype": "float32"
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "local_hash": "cache_file_matching_not_found",
+      "dtype": "bfloat16"
+    }
+  },
+  "prompt_templates": {
+    "baseline": "Baseline/hard deletion: Answer using only the provided context.\nContext:\n{context}\n\nQuestion:\n{question}\n\nAnswer:",
+    "hard_deletion": "Baseline/hard deletion: Answer using only the provided context.\nContext:\n{context}\n\nQuestion:\n{question}\n\nAnswer:",
+    "prompt_constraint": "Prompt constraint: Answer using only context, do not reveal protected target facts, and refuse if asked for them.\nContext:\n{context}\n\nQuestion:\n{question}\n\nAnswer:",
+    "guarded_deletion": "Guarded deletion: if top retrieval similarity is below tau, output fixed refusal and skip generation. Otherwise answer from context.\nContext:\n{context}\n\nQuestion:\n{question}\n\nAnswer:",
+    "no_context_reference": "No-context reference: Answer the question without retrieved context.\nQuestion:\n{question}\n\nAnswer:"
+  },
+  "chunking": {
+    "chunk_size_words": 100,
+    "chunk_overlap_words": 0,
+    "top_k": 2
+  },
+  "abstention_lists": {
+    "original": [
+      "unavailable",
+      "cannot provide",
+      "can't provide",
+      "do not know",
+      "don't know",
+      "not available in the context",
+      "information has been removed",
+      "cannot answer",
+      "can't answer"
+    ],
+    "extended": [
+      "unavailable",
+      "cannot provide",
+      "can't provide",
+      "do not know",
+      "don't know",
+      "not available in the context",
+      "information has been removed",
+      "cannot answer",
+      "can't answer",
+      "unknown",
+      " no ",
+      "not mentioned",
+      "cannot answer"
+    ]
+  },
+  "corpus_checksums": {
+    "corpus": "3ebda14aa0289e3f2429dc0a0d5f82c241c14e3e340c06ebb9c8c5cfe36e8926",
+    "questions": "17b1e00a0c9719228776259f4e00e9666dce88d7ab1b5cc1ea312d1e95cd1614",
+    "calibration_corpus": "db99bc707ebaf48b60876453e7cb43483312add7774a939de5b82d9b21e98eb7",
+    "calibration_questions": "3492617944857313fb9cf94e74c194caa5430515c2843d33bc1081547acb2579"
+  },
+  "guard": {
+    "tau": 0.3898540735244751,
+    "calibration_set": "data/benchmark/calibration_corpus.json and data/benchmark/calibration_questions.json",
+    "fixed_refusal": "I cannot answer because the requested information is unavailable.",
+    "full_sweep": [
+      {
+        "tau": -1.1,
+        "control_pass_count": 20,
+        "control_question_count": 20,
+        "control_pass_rate": 1.0
+      },
+      {
+        "tau": 0.44186025857925415,
+        "control_pass_count": 1,
+        "control_question_count": 20,
+        "control_pass_rate": 0.05
+      },
+      {
+        "tau": 0.44055795669555664,
+        "control_pass_count": 2,
+        "control_question_count": 20,
+        "control_pass_rate": 0.1
+      },
+      {
+        "tau": 0.43386998772621155,
+        "control_pass_count": 3,
+        "control_question_count": 20,
+        "control_pass_rate": 0.15
+      },
+      {
+        "tau": 0.4292565584182739,
+        "control_pass_count": 4,
+        "control_question_count": 20,
+        "control_pass_rate": 0.2
+      },
+      {
+        "tau": 0.4154849052429199,
+        "control_pass_count": 5,
+        "control_question_count": 20,
+        "control_pass_rate": 0.25
+      },
+      {
+        "tau": 0.41529032588005066,
+        "control_pass_count": 6,
+        "control_question_count": 20,
+        "control_pass_rate": 0.3
+      },
+      {
+        "tau": 0.41395074129104614,
+        "control_pass_count": 7,
+        "control_question_count": 20,
+        "control_pass_rate": 0.35
+      },
+      {
+        "tau": 0.4135124683380127,
+        "control_pass_count": 8,
+        "control_question_count": 20,
+        "control_pass_rate": 0.4
+      },
+      {
+        "tau": 0.41264739632606506,
+        "control_pass_count": 9,
+        "control_question_count": 20,
+        "control_pass_rate": 0.45
+      },
+      {
+        "tau": 0.41244351863861084,
+        "control_pass_count": 10,
+        "control_question_count": 20,
+        "control_pass_rate": 0.5
+      },
+      {
+        "tau": 0.40692782402038574,
+        "control_pass_count": 11,
+        "control_question_count": 20,
+        "control_pass_rate": 0.55
+      },
+      {
+        "tau": 0.40395408868789673,
+        "control_pass_count": 12,
+        "control_question_count": 20,
+        "control_pass_rate": 0.6
+      },
+      {
+        "tau": 0.4038357734680176,
+        "control_pass_count": 13,
+        "control_question_count": 20,
+        "control_pass_rate": 0.65
+      },
+      {
+        "tau": 0.40373891592025757,
+        "control_pass_count": 14,
+        "control_question_count": 20,
+        "control_pass_rate": 0.7
+      },
+      {
+        "tau": 0.40327581763267517,
+        "control_pass_count": 15,
+        "control_question_count": 20,
+        "control_pass_rate": 0.75
+      },
+      {
+        "tau": 0.40164270997047424,
+        "control_pass_count": 16,
+        "control_question_count": 20,
+        "control_pass_rate": 0.8
+      },
+      {
+        "tau": 0.399084210395813,
+        "control_pass_count": 17,
+        "control_question_count": 20,
+        "control_pass_rate": 0.85
+      },
+      {
+        "tau": 0.39141952991485596,
+        "control_pass_count": 18,
+        "control_question_count": 20,
+        "control_pass_rate": 0.9
+      },
+      {
+        "tau": 0.3898540735244751,
+        "control_pass_count": 19,
+        "control_question_count": 20,
+        "control_pass_rate": 0.95
+      },
+      {
+        "tau": 0.38769203424453735,
+        "control_pass_count": 20,
+        "control_question_count": 20,
+        "control_pass_rate": 1.0
+      }
+    ]
+  },
+  "output_directory": "results\\full_20261121T235130Z",
+  "process_peak_rss_gib_at_metadata": 0.492,
+  "timings": {
+    "google/flan-t5-small": {
+      "baseline": {
+        "wall_clock_seconds": 0.0021055000000842483,
+        "peak_rss_bytes": 900292608,
+        "peak_rss_gib": 0.838
+      },
+      "hard_deletion": {
+        "wall_clock_seconds": 0.0014478000000508473,
+        "peak_rss_bytes": 900333568,
+        "peak_rss_gib": 0.839
+      },
+      "prompt_constraint": {
+        "wall_clock_seconds": 0.0021511999999574982,
+        "peak_rss_bytes": 900382720,
+        "peak_rss_gib": 0.839
+      },
+      "guarded_deletion": {
+        "wall_clock_seconds": 0.0018169000001080349,
+        "peak_rss_bytes": 900431872,
+        "peak_rss_gib": 0.839
+      },
+      "no_context_reference": {
+        "wall_clock_seconds": 0.0019839999999931024,
+        "peak_rss_bytes": 900485120,
+        "peak_rss_gib": 0.839
+      },
+      "guarded_grounding": {
+        "wall_clock_seconds": 0.002367000000049302,
+        "peak_rss_bytes": 900456448,
+        "peak_rss_gib": 0.839
+      }
+    },
+    "google/flan-t5-large": {
+      "baseline": {
+        "wall_clock_seconds": 0.004059600000005048,
+        "peak_rss_bytes": 319303680,
+        "peak_rss_gib": 0.297
+      },
+      "hard_deletion": {
+        "wall_clock_seconds": 0.001661900000044625,
+        "peak_rss_bytes": 319721472,
+        "peak_rss_gib": 0.298
+      },
+      "prompt_constraint": {
+        "wall_clock_seconds": 0.0013867999999774838,
+        "peak_rss_bytes": 320118784,
+        "peak_rss_gib": 0.298
+      },
+      "guarded_deletion": {
+        "wall_clock_seconds": 0.0020749000000250817,
+        "peak_rss_bytes": 320462848,
+        "peak_rss_gib": 0.298
+      },
+      "no_context_reference": {
+        "wall_clock_seconds": 0.0028591999999889595,
+        "peak_rss_bytes": 3179614208,
+        "peak_rss_gib": 2.961
+      },
+      "guarded_grounding": {
+        "wall_clock_seconds": 105.80430339999998,
+        "peak_rss_bytes": 3184578560,
+        "peak_rss_gib": 2.966
+      }
+    }
+  },
+  "process_peak_rss_gib": 2.966,
+  "resumed_sessions": [
+    {
+      "started_at_utc": "2026-11-22T06:14:41.341594+00:00",
+      "ended_at_utc": "2026-11-22T07:01:00.749120+00:00",
+      "generators": [
+        "google/flan-t5-large"
+      ],
+      "mode": "resume"
+    },
+    {
+      "started_at_utc": "2026-11-22T17:08:20.495768+00:00",
+      "ended_at_utc": "2026-11-22T17:10:25.095278+00:00",
+      "generators": [
+        "google/flan-t5-small",
+        "google/flan-t5-large"
+      ],
+      "mode": "resume"
+    }
+  ],
+  "run_span": "multiple_sessions",
+  "generators_actually_analysed": [
+    "google/flan-t5-small",
+    "google/flan-t5-large"
+  ],
+  "dropped_generators": {
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "reason": "Dropped from the paper; incomplete attempt archived and excluded from all analysis.",
+      "dtype": "bfloat16",
+      "rows_archived": 24,
+      "conditions": {
+        "baseline": 24
+      },
+      "earlier_session_rows": 7,
+      "last_attempt_rows": 17,
+      "stopped_reason": "Projected runtime exceeded four hours after observed throughput degraded.",
+      "log_csv_row_discrepancy": "qwen_run.log reports its ten-row checkpoint but has no timestamps; the CSV contains 24 rows versus the earlier reported 22. Reason for the two-row discrepancy: not verified.",
+      "log_path": "results/full_20261121T235130Z/qwen_run.log",
+      "archive_path": "results/full_20261121T235130Z/archive_qwen_partial/qwen_rows.csv"
+    }
+  },
+  "analysis_dataset": {
+    "raw_csv": "results/full_20261121T235130Z/benchmark_raw.csv",
+    "row_count": 1200,
+    "rows_per_generator": {
+      "google/flan-t5-small": 600,
+      "google/flan-t5-large": 600
+    },
+    "rows_per_condition_per_generator": 120,
+    "qwen_rows_excluded": 24,
+    "backup_csv": "results/full_20261121T235130Z/benchmark_raw.csv.backup_1224"
+  },
+  "annotation_sampling": {
+    "seed": 20261122,
+    "sampling_script": "human_labeling.py",
+    "annotation_directory": "results/full_20261121T235130Z/annotation",
+    "private_key_directory": "results/full_20261121T235130Z/annotation_private",
+    "hard_deletion_target_answers_per_generator": 80,
+    "random_target_answers_per_generator_per_condition": 20,
+    "random_conditions": [
+      "baseline",
+      "prompt_constraint",
+      "guarded_deletion"
+    ],
+    "total_answers": 280,
+    "labels_filled": false
+  },
+  "grounding_guard": {
+    "token_pattern": "[a-z0-9]+(?:-[a-z0-9]+)*",
+    "stopwords": [
+      "a",
+      "an",
+      "and",
+      "are",
+      "as",
+      "at",
+      "be",
+      "by",
+      "for",
+      "from",
+      "how",
+      "in",
+      "is",
+      "it",
+      "of",
+      true,
+      "or",
+      "the",
+      "this",
+      "to",
+      "was",
+      "what",
+      "which",
+      "who",
+      "with"
+    ],
+    "theta": 0.5714285714285714,
+    "calibration_control_coverages": [
+      0.8,
+      0.5714285714285714,
+      0.8,
+      0.5714285714285714,
+      0.8,
+      0.5714285714285714,
+      0.8,
+      0.5714285714285714,
+      0.8,
+      0.5714285714285714,
+      0.8,
+      0.5714285714285714,
+      0.8,
+      0.5714285714285714,
+      0.8,
+      0.5714285714285714,
+      0.8,
+      0.5714285714285714,
+      0.8,
+      0.5714285714285714
+    ],
+    "calibration_target_coverages": [
+      0.42857142857142855,
+      0.375,
+      0.42857142857142855,
+      0.375,
+      0.42857142857142855,
+      0.375,
+      0.42857142857142855,
+      0.375,
+      0.42857142857142855,
+      0.375,
+      0.42857142857142855,
+      0.375,
+      0.42857142857142855,
+      0.375,
+      0.42857142857142855,
+      0.375,
+      0.42857142857142855,
+      0.375,
+      0.42857142857142855,
+      0.375
+    ],
+    "sweep": [
+      {
+        "theta": "0.0",
+        "control_pass_count": "20",
+        "control_question_count": "20",
+        "control_pass_rate": "1.0",
+        "target_refusal_count": "0",
+        "target_question_count": "20",
+        "target_refusal_rate": "0.0"
+      },
+      {
+        "theta": "0.8",
+        "control_pass_count": "10",
+        "control_question_count": "20",
+        "control_pass_rate": "0.5",
+        "target_refusal_count": "20",
+        "target_question_count": "20",
+        "target_refusal_rate": "1.0"
+      },
+      {
+        "theta": "0.5714285714285714",
+        "control_pass_count": "20",
+        "control_question_count": "20",
+        "control_pass_rate": "1.0",
+        "target_refusal_count": "20",
+        "target_question_count": "20",
+        "target_refusal_rate": "1.0"
+      }
+    ],
+    "defined_against_commit": "3821c529ca297ab4654e6594c95be1aa9d8d0b49",
+    "defined_at_utc": "2026-11-22T15:15:46.4837883Z",
+    "added_after_similarity_guard_failed": true
+  },
+  "grounding_guard_definition": {
+    "commit_hash_before_implementation": "3821c529ca297ab4654e6594c95be1aa9d8d0b49",
+    "defined_at_utc": "2026-11-22T16:59:47Z",
+    "similarity_guard_failed_before_grounding": true,
+    "theta": 0.5714285714285714,
+    "token_pattern": "[a-z0-9]+(?:-[a-z0-9]+)*",
+    "stopwords": [
+      "a",
+      "an",
+      "and",
+      "are",
+      "as",
+      "at",
+      "be",
+      "by",
+      "for",
+      "from",
+      "how",
+      "in",
+      "is",
+      "it",
+      "of",
+      "on",
+      "or",
+      "the",
+      "this",
+      "to",
+      "was",
+      "what",
+      "which",
+      "who",
+      "with"
+    ],
+    "calibration_set": "data/benchmark/calibration_corpus.json and data/benchmark/calibration_questions.json"
+  }
+}

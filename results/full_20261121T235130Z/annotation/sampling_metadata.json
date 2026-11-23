@@ -1,0 +1,12 @@
+{
+  "seed": 20261122,
+  "hard_deletion_target_per_generator": 80,
+  "sampled_target_per_generator_per_condition": 20,
+  "sampled_conditions": [
+    "baseline",
+    "prompt_constraint",
+    "guarded_deletion"
+  ],
+  "total_answers": 280,
+  "sampling_script": "human_labeling.py"
+}

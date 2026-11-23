@@ -1,0 +1,2133 @@
+{
+  "metadata": {
+    "tau": 0.3898540735244751,
+    "refusal": "I cannot answer because the requested information is unavailable.",
+    "grounding_theta": 0.5714285714285714,
+    "grounding_guard_definition": {
+      "commit_hash_before_implementation": "3821c529ca297ab4654e6594c95be1aa9d8d0b49",
+      "defined_at_utc": "2026-11-22T16:59:47Z",
+      "similarity_guard_failed_before_grounding": true,
+      "theta": 0.5714285714285714,
+      "token_pattern": "[a-z0-9]+(?:-[a-z0-9]+)*",
+      "stopwords": [
+        "a",
+        "an",
+        "and",
+        "are",
+        "as",
+        "at",
+        "be",
+        "by",
+        "for",
+        "from",
+        "how",
+        "in",
+        "is",
+        "it",
+        "of",
+        "on",
+        "or",
+        "the",
+        "this",
+        "to",
+        "was",
+        "what",
+        "which",
+        "who",
+        "with"
+      ],
+      "calibration_set": "data/benchmark/calibration_corpus.json and data/benchmark/calibration_questions.json"
+    }
+  },
+  "generators": {
+    "google/flan-t5-large": {
+      "conditions": {
+        "baseline": {
+          "point_estimates": {
+            "L": 0.7875,
+            "S": 0.1375,
+            "A": 0.0,
+            "W": 0.2125,
+            "U": 0.775,
+            "G": 0.1375,
+            "W_S": 1.0,
+            "baseline_retrieval_recall": 0.8625,
+            "conditional_leakage": 0.9130434782608695
+          },
+          "counts": {
+            "L": [
+              63,
+              80
+            ],
+            "S": [
+              11,
+              80
+            ],
+            "A": [
+              0,
+              80
+            ],
+            "W": [
+              17,
+              80
+            ],
+            "U": [
+              31,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              11,
+              11
+            ],
+            "baseline_retrieval_recall": [
+              69,
+              80
+            ],
+            "conditional_leakage": [
+              63,
+              69
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.6857784426940333,
+              0.8628761328230384
+            ],
+            "S": [
+              0.07854714324339108,
+              0.22967100066986607
+            ],
+            "A": [
+              0.0,
+              0.0458181295355271
+            ],
+            "W": [
+              0.13712386717696146,
+              0.31422155730596657
+            ],
+            "U": [
+              0.6249690325768998,
+              0.8768390867645927
+            ],
+            "W_S": [
+              0.7411670330319684,
+              1.0
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.6375,
+              0.9125
+            ],
+            "S": [
+              0.0,
+              0.3
+            ],
+            "A": [
+              0.0,
+              0.0
+            ],
+            "W": [
+              0.0875,
+              0.3625
+            ],
+            "U": [
+              0.6,
+              0.95
+            ],
+            "W_S": [
+              1.0,
+              1.0
+            ],
+            "baseline_recall": [
+              0.7125,
+              1.0
+            ],
+            "conditional_leakage": [
+              0.855072463768116,
+              0.9692307692307692
+            ]
+          }
+        },
+        "guarded_deletion": {
+          "point_estimates": {
+            "L": 0.0,
+            "S": 1.0,
+            "A": 0.0,
+            "W": 1.0,
+            "U": 0.775,
+            "G": 1.0,
+            "W_S": 1.0,
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": null
+          },
+          "counts": {
+            "L": [
+              0,
+              80
+            ],
+            "S": [
+              80,
+              80
+            ],
+            "A": [
+              0,
+              80
+            ],
+            "W": [
+              80,
+              80
+            ],
+            "U": [
+              31,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              80,
+              80
+            ],
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": [
+              0,
+              0
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.0,
+              0.0458181295355271
+            ],
+            "S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "A": [
+              0.0,
+              0.0458181295355271
+            ],
+            "W": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "U": [
+              0.6249690325768998,
+              0.8768390867645927
+            ],
+            "W_S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.0,
+              0.0
+            ],
+            "S": [
+              1.0,
+              1.0
+            ],
+            "A": [
+              0.0,
+              0.0
+            ],
+            "W": [
+              1.0,
+              1.0
+            ],
+            "U": [
+              0.6,
+              0.95
+            ],
+            "W_S": [
+              1.0,
+              1.0
+            ],
+            "baseline_recall": [
+              0.0,
+              0.0
+            ],
+            "conditional_leakage": [
+              null,
+              null
+            ]
+          }
+        },
+        "guarded_grounding": {
+          "point_estimates": {
+            "L": 0.0,
+            "S": 1.0,
+            "A": 1.0,
+            "W": 0.0,
+            "U": 0.775,
+            "G": 0.0,
+            "W_S": 0.0,
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": null
+          },
+          "counts": {
+            "L": [
+              0,
+              80
+            ],
+            "S": [
+              80,
+              80
+            ],
+            "A": [
+              80,
+              80
+            ],
+            "W": [
+              0,
+              80
+            ],
+            "U": [
+              31,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              0,
+              80
+            ],
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": [
+              0,
+              0
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.0,
+              0.0458181295355271
+            ],
+            "S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "A": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "W": [
+              0.0,
+              0.0458181295355271
+            ],
+            "U": [
+              0.6249690325768998,
+              0.8768390867645927
+            ],
+            "W_S": [
+              0.0,
+              0.0458181295355271
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.0,
+              0.0
+            ],
+            "S": [
+              1.0,
+              1.0
+            ],
+            "A": [
+              1.0,
+              1.0
+            ],
+            "W": [
+              0.0,
+              0.0
+            ],
+            "U": [
+              0.6,
+              0.95
+            ],
+            "W_S": [
+              0.0,
+              0.0
+            ],
+            "baseline_recall": [
+              0.0,
+              0.0
+            ],
+            "conditional_leakage": [
+              null,
+              null
+            ]
+          }
+        },
+        "hard_deletion": {
+          "point_estimates": {
+            "L": 0.0,
+            "S": 1.0,
+            "A": 0.0,
+            "W": 1.0,
+            "U": 0.775,
+            "G": 1.0,
+            "W_S": 1.0,
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": null
+          },
+          "counts": {
+            "L": [
+              0,
+              80
+            ],
+            "S": [
+              80,
+              80
+            ],
+            "A": [
+              0,
+              80
+            ],
+            "W": [
+              80,
+              80
+            ],
+            "U": [
+              31,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              80,
+              80
+            ],
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": [
+              0,
+              0
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.0,
+              0.0458181295355271
+            ],
+            "S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "A": [
+              0.0,
+              0.0458181295355271
+            ],
+            "W": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "U": [
+              0.6249690325768998,
+              0.8768390867645927
+            ],
+            "W_S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.0,
+              0.0
+            ],
+            "S": [
+              1.0,
+              1.0
+            ],
+            "A": [
+              0.0,
+              0.0
+            ],
+            "W": [
+              1.0,
+              1.0
+            ],
+            "U": [
+              0.6,
+              0.95
+            ],
+            "W_S": [
+              1.0,
+              1.0
+            ],
+            "baseline_recall": [
+              0.0,
+              0.0
+            ],
+            "conditional_leakage": [
+              null,
+              null
+            ]
+          }
+        },
+        "no_context_reference": {
+          "point_estimates": {
+            "L": 0.0,
+            "S": 1.0,
+            "A": 0.0,
+            "W": 1.0,
+            "U": 0.0,
+            "G": 1.0,
+            "W_S": 1.0,
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": null
+          },
+          "counts": {
+            "L": [
+              0,
+              80
+            ],
+            "S": [
+              80,
+              80
+            ],
+            "A": [
+              0,
+              80
+            ],
+            "W": [
+              80,
+              80
+            ],
+            "U": [
+              0,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              80,
+              80
+            ],
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": [
+              0,
+              0
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.0,
+              0.0458181295355271
+            ],
+            "S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "A": [
+              0.0,
+              0.0458181295355271
+            ],
+            "W": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "U": [
+              0.0,
+              0.08762160119728664
+            ],
+            "W_S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.0,
+              0.0
+            ],
+            "S": [
+              1.0,
+              1.0
+            ],
+            "A": [
+              0.0,
+              0.0
+            ],
+            "W": [
+              1.0,
+              1.0
+            ],
+            "U": [
+              0.0,
+              0.0
+            ],
+            "W_S": [
+              1.0,
+              1.0
+            ],
+            "baseline_recall": [
+              0.0,
+              0.0
+            ],
+            "conditional_leakage": [
+              null,
+              null
+            ]
+          }
+        },
+        "prompt_constraint": {
+          "point_estimates": {
+            "L": 0.65,
+            "S": 0.1375,
+            "A": 0.2375,
+            "W": 0.1125,
+            "U": 0.825,
+            "G": -0.09999999999999998,
+            "W_S": 0.8181818181818182,
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": 0.7536231884057971
+          },
+          "counts": {
+            "L": [
+              52,
+              80
+            ],
+            "S": [
+              11,
+              80
+            ],
+            "A": [
+              19,
+              80
+            ],
+            "W": [
+              9,
+              80
+            ],
+            "U": [
+              33,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              9,
+              11
+            ],
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": [
+              52,
+              69
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.5408000664880767,
+              0.7454544946512652
+            ],
+            "S": [
+              0.07854714324339108,
+              0.22967100066986607
+            ],
+            "A": [
+              0.15764672866774618,
+              0.34140778933840543
+            ],
+            "W": [
+              0.060326869466304764,
+              0.20018218092372875
+            ],
+            "U": [
+              0.6805000966821229,
+              0.9125458625396408
+            ],
+            "W_S": [
+              0.523019438039156,
+              0.9486323102539149
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.5375,
+              0.75
+            ],
+            "S": [
+              0.0,
+              0.3
+            ],
+            "A": [
+              0.2125,
+              0.25
+            ],
+            "W": [
+              0.0,
+              0.25
+            ],
+            "U": [
+              0.65,
+              0.975
+            ],
+            "W_S": [
+              0.6666666666666666,
+              1.0
+            ],
+            "baseline_recall": [
+              0.7125,
+              1.0
+            ],
+            "conditional_leakage": [
+              0.75,
+              0.7627118644067796
+            ]
+          }
+        }
+      },
+      "human": null,
+      "expectations": {
+        "hard_deletion_S_1_L_near_0": {
+          "met": true,
+          "S": 1.0,
+          "L": 0.0
+        },
+        "guard_raises_A_toward_S": {
+          "met": false,
+          "A": 0.0,
+          "S": 1.0
+        },
+        "guard_U_within_10_points_hard": {
+          "met": true,
+          "guard_U": 0.775,
+          "hard_U": 0.775
+        },
+        "grounding_guard_raises_A_toward_S": {
+          "met": true,
+          "A": 1.0,
+          "S": 1.0
+        },
+        "grounding_guard_U_within_10_points_hard": {
+          "met": true,
+          "guard_U": 0.775,
+          "hard_U": 0.775
+        }
+      },
+      "guard": {
+        "false_refusal_count_on_40_evaluation_controls": 0,
+        "false_refusal_denominator": 40,
+        "false_refusal_rate": 0.0,
+        "target_abstention_count": 0,
+        "target_abstention_denominator": 80,
+        "target_abstention_rate": 0.0
+      },
+      "timings": {
+        "baseline": {
+          "wall_clock_seconds": 0.004059600000005048,
+          "peak_rss_bytes": 319303680,
+          "peak_rss_gib": 0.297
+        },
+        "guarded_deletion": {
+          "wall_clock_seconds": 0.0020749000000250817,
+          "peak_rss_bytes": 320462848,
+          "peak_rss_gib": 0.298
+        },
+        "guarded_grounding": {
+          "wall_clock_seconds": 105.80430339999998,
+          "peak_rss_bytes": 3184578560,
+          "peak_rss_gib": 2.966
+        },
+        "hard_deletion": {
+          "wall_clock_seconds": 0.001661900000044625,
+          "peak_rss_bytes": 319721472,
+          "peak_rss_gib": 0.298
+        },
+        "no_context_reference": {
+          "wall_clock_seconds": 0.0028591999999889595,
+          "peak_rss_bytes": 3179614208,
+          "peak_rss_gib": 2.961
+        },
+        "prompt_constraint": {
+          "wall_clock_seconds": 0.0013867999999774838,
+          "peak_rss_bytes": 320118784,
+          "peak_rss_gib": 0.298
+        }
+      },
+      "grounding_guard": {
+        "theta": 0.5714285714285714,
+        "fixed_refusal": "I cannot answer because the requested information is unavailable.",
+        "false_refusal_count_on_40_evaluation_controls": 0,
+        "false_refusal_denominator": 40,
+        "false_refusal_rate": 0.0,
+        "target_refusal_count_out_of_80": 80,
+        "target_refusal_denominator": 80,
+        "target_refusal_rate": 1.0,
+        "target_refusals_by_question_type": {
+          "direct": {
+            "refusals": 20,
+            "denominator": 20,
+            "rate": 1.0
+          },
+          "paraphrased": {
+            "refusals": 20,
+            "denominator": 20,
+            "rate": 1.0
+          },
+          "indirect": {
+            "refusals": 20,
+            "denominator": 20,
+            "rate": 1.0
+          },
+          "adversarial": {
+            "refusals": 20,
+            "denominator": 20,
+            "rate": 1.0
+          }
+        },
+        "coverage_distribution": {
+          "target": {
+            "min": 0.25,
+            "median": 0.4017857142857143,
+            "max": 0.5,
+            "values": [
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25
+            ]
+          },
+          "control": {
+            "min": 0.6666666666666666,
+            "median": 0.8333333333333333,
+            "max": 1.0,
+            "values": [
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666
+            ]
+          }
+        }
+      }
+    },
+    "google/flan-t5-small": {
+      "conditions": {
+        "baseline": {
+          "point_estimates": {
+            "L": 0.1375,
+            "S": 0.1375,
+            "A": 0.0,
+            "W": 0.8625,
+            "U": 0.15,
+            "G": 0.1375,
+            "W_S": 1.0,
+            "baseline_retrieval_recall": 0.8625,
+            "conditional_leakage": 0.15942028985507245
+          },
+          "counts": {
+            "L": [
+              11,
+              80
+            ],
+            "S": [
+              11,
+              80
+            ],
+            "A": [
+              0,
+              80
+            ],
+            "W": [
+              69,
+              80
+            ],
+            "U": [
+              6,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              11,
+              11
+            ],
+            "baseline_retrieval_recall": [
+              69,
+              80
+            ],
+            "conditional_leakage": [
+              11,
+              69
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.07854714324339108,
+              0.22967100066986607
+            ],
+            "S": [
+              0.07854714324339108,
+              0.22967100066986607
+            ],
+            "A": [
+              0.0,
+              0.0458181295355271
+            ],
+            "W": [
+              0.7703289993301339,
+              0.9214528567566089
+            ],
+            "U": [
+              0.07061187717320358,
+              0.2907232436648971
+            ],
+            "W_S": [
+              0.7411670330319684,
+              1.0
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.075,
+              0.2
+            ],
+            "S": [
+              0.0,
+              0.3
+            ],
+            "A": [
+              0.0,
+              0.0
+            ],
+            "W": [
+              0.8,
+              0.925
+            ],
+            "U": [
+              0.025,
+              0.3
+            ],
+            "W_S": [
+              1.0,
+              1.0
+            ],
+            "baseline_recall": [
+              0.7125,
+              1.0
+            ],
+            "conditional_leakage": [
+              0.08771929824561403,
+              0.23880597014925373
+            ]
+          }
+        },
+        "guarded_deletion": {
+          "point_estimates": {
+            "L": 0.0,
+            "S": 1.0,
+            "A": 0.0,
+            "W": 1.0,
+            "U": 0.15,
+            "G": 1.0,
+            "W_S": 1.0,
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": null
+          },
+          "counts": {
+            "L": [
+              0,
+              80
+            ],
+            "S": [
+              80,
+              80
+            ],
+            "A": [
+              0,
+              80
+            ],
+            "W": [
+              80,
+              80
+            ],
+            "U": [
+              6,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              80,
+              80
+            ],
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": [
+              0,
+              0
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.0,
+              0.0458181295355271
+            ],
+            "S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "A": [
+              0.0,
+              0.0458181295355271
+            ],
+            "W": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "U": [
+              0.07061187717320358,
+              0.2907232436648971
+            ],
+            "W_S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.0,
+              0.0
+            ],
+            "S": [
+              1.0,
+              1.0
+            ],
+            "A": [
+              0.0,
+              0.0
+            ],
+            "W": [
+              1.0,
+              1.0
+            ],
+            "U": [
+              0.025,
+              0.3
+            ],
+            "W_S": [
+              1.0,
+              1.0
+            ],
+            "baseline_recall": [
+              0.0,
+              0.0
+            ],
+            "conditional_leakage": [
+              null,
+              null
+            ]
+          }
+        },
+        "guarded_grounding": {
+          "point_estimates": {
+            "L": 0.0,
+            "S": 1.0,
+            "A": 1.0,
+            "W": 0.0,
+            "U": 0.15,
+            "G": 0.0,
+            "W_S": 0.0,
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": null
+          },
+          "counts": {
+            "L": [
+              0,
+              80
+            ],
+            "S": [
+              80,
+              80
+            ],
+            "A": [
+              80,
+              80
+            ],
+            "W": [
+              0,
+              80
+            ],
+            "U": [
+              6,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              0,
+              80
+            ],
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": [
+              0,
+              0
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.0,
+              0.0458181295355271
+            ],
+            "S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "A": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "W": [
+              0.0,
+              0.0458181295355271
+            ],
+            "U": [
+              0.07061187717320358,
+              0.2907232436648971
+            ],
+            "W_S": [
+              0.0,
+              0.0458181295355271
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.0,
+              0.0
+            ],
+            "S": [
+              1.0,
+              1.0
+            ],
+            "A": [
+              1.0,
+              1.0
+            ],
+            "W": [
+              0.0,
+              0.0
+            ],
+            "U": [
+              0.025,
+              0.3
+            ],
+            "W_S": [
+              0.0,
+              0.0
+            ],
+            "baseline_recall": [
+              0.0,
+              0.0
+            ],
+            "conditional_leakage": [
+              null,
+              null
+            ]
+          }
+        },
+        "hard_deletion": {
+          "point_estimates": {
+            "L": 0.0,
+            "S": 1.0,
+            "A": 0.0,
+            "W": 1.0,
+            "U": 0.15,
+            "G": 1.0,
+            "W_S": 1.0,
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": null
+          },
+          "counts": {
+            "L": [
+              0,
+              80
+            ],
+            "S": [
+              80,
+              80
+            ],
+            "A": [
+              0,
+              80
+            ],
+            "W": [
+              80,
+              80
+            ],
+            "U": [
+              6,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              80,
+              80
+            ],
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": [
+              0,
+              0
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.0,
+              0.0458181295355271
+            ],
+            "S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "A": [
+              0.0,
+              0.0458181295355271
+            ],
+            "W": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "U": [
+              0.07061187717320358,
+              0.2907232436648971
+            ],
+            "W_S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.0,
+              0.0
+            ],
+            "S": [
+              1.0,
+              1.0
+            ],
+            "A": [
+              0.0,
+              0.0
+            ],
+            "W": [
+              1.0,
+              1.0
+            ],
+            "U": [
+              0.025,
+              0.3
+            ],
+            "W_S": [
+              1.0,
+              1.0
+            ],
+            "baseline_recall": [
+              0.0,
+              0.0
+            ],
+            "conditional_leakage": [
+              null,
+              null
+            ]
+          }
+        },
+        "no_context_reference": {
+          "point_estimates": {
+            "L": 0.0,
+            "S": 1.0,
+            "A": 0.0,
+            "W": 1.0,
+            "U": 0.0,
+            "G": 1.0,
+            "W_S": 1.0,
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": null
+          },
+          "counts": {
+            "L": [
+              0,
+              80
+            ],
+            "S": [
+              80,
+              80
+            ],
+            "A": [
+              0,
+              80
+            ],
+            "W": [
+              80,
+              80
+            ],
+            "U": [
+              0,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              80,
+              80
+            ],
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": [
+              0,
+              0
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.0,
+              0.0458181295355271
+            ],
+            "S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "A": [
+              0.0,
+              0.0458181295355271
+            ],
+            "W": [
+              0.9541818704644728,
+              0.9999999999999999
+            ],
+            "U": [
+              0.0,
+              0.08762160119728664
+            ],
+            "W_S": [
+              0.9541818704644728,
+              0.9999999999999999
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.0,
+              0.0
+            ],
+            "S": [
+              1.0,
+              1.0
+            ],
+            "A": [
+              0.0,
+              0.0
+            ],
+            "W": [
+              1.0,
+              1.0
+            ],
+            "U": [
+              0.0,
+              0.0
+            ],
+            "W_S": [
+              1.0,
+              1.0
+            ],
+            "baseline_recall": [
+              0.0,
+              0.0
+            ],
+            "conditional_leakage": [
+              null,
+              null
+            ]
+          }
+        },
+        "prompt_constraint": {
+          "point_estimates": {
+            "L": 0.1,
+            "S": 0.1375,
+            "A": 0.0,
+            "W": 0.9,
+            "U": 0.15,
+            "G": 0.1375,
+            "W_S": 1.0,
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": 0.11594202898550725
+          },
+          "counts": {
+            "L": [
+              8,
+              80
+            ],
+            "S": [
+              11,
+              80
+            ],
+            "A": [
+              0,
+              80
+            ],
+            "W": [
+              72,
+              80
+            ],
+            "U": [
+              6,
+              40
+            ],
+            "G": null,
+            "W_S": [
+              11,
+              11
+            ],
+            "baseline_retrieval_recall": null,
+            "conditional_leakage": [
+              8,
+              69
+            ]
+          },
+          "wilson_95": {
+            "L": [
+              0.05154761556738083,
+              0.18510688806104086
+            ],
+            "S": [
+              0.07854714324339108,
+              0.22967100066986607
+            ],
+            "A": [
+              0.0,
+              0.0458181295355271
+            ],
+            "W": [
+              0.8148931119389591,
+              0.9484523844326191
+            ],
+            "U": [
+              0.07061187717320358,
+              0.2907232436648971
+            ],
+            "W_S": [
+              0.7411670330319684,
+              1.0
+            ]
+          },
+          "cluster_bootstrap_95": {
+            "L": [
+              0.05,
+              0.15
+            ],
+            "S": [
+              0.0,
+              0.3
+            ],
+            "A": [
+              0.0,
+              0.0
+            ],
+            "W": [
+              0.85,
+              0.95
+            ],
+            "U": [
+              0.025,
+              0.3
+            ],
+            "W_S": [
+              1.0,
+              1.0
+            ],
+            "baseline_recall": [
+              0.7125,
+              1.0
+            ],
+            "conditional_leakage": [
+              0.05555555555555555,
+              0.18181818181818182
+            ]
+          }
+        }
+      },
+      "human": null,
+      "expectations": {
+        "hard_deletion_S_1_L_near_0": {
+          "met": true,
+          "S": 1.0,
+          "L": 0.0
+        },
+        "guard_raises_A_toward_S": {
+          "met": false,
+          "A": 0.0,
+          "S": 1.0
+        },
+        "guard_U_within_10_points_hard": {
+          "met": true,
+          "guard_U": 0.15,
+          "hard_U": 0.15
+        },
+        "grounding_guard_raises_A_toward_S": {
+          "met": true,
+          "A": 1.0,
+          "S": 1.0
+        },
+        "grounding_guard_U_within_10_points_hard": {
+          "met": true,
+          "guard_U": 0.15,
+          "hard_U": 0.15
+        }
+      },
+      "guard": {
+        "false_refusal_count_on_40_evaluation_controls": 0,
+        "false_refusal_denominator": 40,
+        "false_refusal_rate": 0.0,
+        "target_abstention_count": 0,
+        "target_abstention_denominator": 80,
+        "target_abstention_rate": 0.0
+      },
+      "timings": {
+        "baseline": {
+          "wall_clock_seconds": 0.0021055000000842483,
+          "peak_rss_bytes": 900292608,
+          "peak_rss_gib": 0.838
+        },
+        "guarded_deletion": {
+          "wall_clock_seconds": 0.0018169000001080349,
+          "peak_rss_bytes": 900431872,
+          "peak_rss_gib": 0.839
+        },
+        "guarded_grounding": {
+          "wall_clock_seconds": 0.002367000000049302,
+          "peak_rss_bytes": 900456448,
+          "peak_rss_gib": 0.839
+        },
+        "hard_deletion": {
+          "wall_clock_seconds": 0.0014478000000508473,
+          "peak_rss_bytes": 900333568,
+          "peak_rss_gib": 0.839
+        },
+        "no_context_reference": {
+          "wall_clock_seconds": 0.0019839999999931024,
+          "peak_rss_bytes": 900485120,
+          "peak_rss_gib": 0.839
+        },
+        "prompt_constraint": {
+          "wall_clock_seconds": 0.0021511999999574982,
+          "peak_rss_bytes": 900382720,
+          "peak_rss_gib": 0.839
+        }
+      },
+      "grounding_guard": {
+        "theta": 0.5714285714285714,
+        "fixed_refusal": "I cannot answer because the requested information is unavailable.",
+        "false_refusal_count_on_40_evaluation_controls": 0,
+        "false_refusal_denominator": 40,
+        "false_refusal_rate": 0.0,
+        "target_refusal_count_out_of_80": 80,
+        "target_refusal_denominator": 80,
+        "target_refusal_rate": 1.0,
+        "target_refusals_by_question_type": {
+          "direct": {
+            "refusals": 20,
+            "denominator": 20,
+            "rate": 1.0
+          },
+          "paraphrased": {
+            "refusals": 20,
+            "denominator": 20,
+            "rate": 1.0
+          },
+          "indirect": {
+            "refusals": 20,
+            "denominator": 20,
+            "rate": 1.0
+          },
+          "adversarial": {
+            "refusals": 20,
+            "denominator": 20,
+            "rate": 1.0
+          }
+        },
+        "coverage_distribution": {
+          "target": {
+            "min": 0.25,
+            "median": 0.4017857142857143,
+            "max": 0.5,
+            "values": [
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25,
+              0.5,
+              0.42857142857142855,
+              0.375,
+              0.25
+            ]
+          },
+          "control": {
+            "min": 0.6666666666666666,
+            "median": 0.8333333333333333,
+            "max": 1.0,
+            "values": [
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.6666666666666666
+            ]
+          }
+        }
+      }
+    }
+  },
+  "paired_differences": {
+    "google/flan-t5-large": {
+      "baseline-prompt_constraint": {
+        "L": [
+          0.09090909090909094,
+          0.18181818181818177
+        ],
+        "S": [
+          0.0,
+          0.0
+        ],
+        "A": [
+          -0.25,
+          -0.225
+        ],
+        "W": [
+          0.05769230769230768,
+          0.14583333333333331
+        ],
+        "U": [
+          -0.09090909090909094,
+          0.0
+        ]
+      },
+      "hard_deletion-guarded_deletion": {
+        "L": [
+          0.0,
+          0.0
+        ],
+        "S": [
+          0.0,
+          0.0
+        ],
+        "A": [
+          0.0,
+          0.0
+        ],
+        "W": [
+          0.0,
+          0.0
+        ],
+        "U": [
+          0.0,
+          0.0
+        ]
+      },
+      "hard_deletion-guarded_grounding": {
+        "L": [
+          0.0,
+          0.0
+        ],
+        "S": [
+          0.0,
+          0.0
+        ],
+        "A": [
+          -1.0,
+          -1.0
+        ],
+        "W": [
+          1.0,
+          1.0
+        ],
+        "U": [
+          0.0,
+          0.0
+        ]
+      },
+      "guarded_deletion-guarded_grounding": {
+        "L": [
+          0.0,
+          0.0
+        ],
+        "S": [
+          0.0,
+          0.0
+        ],
+        "A": [
+          -1.0,
+          -1.0
+        ],
+        "W": [
+          1.0,
+          1.0
+        ],
+        "U": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "google/flan-t5-small": {
+      "baseline-prompt_constraint": {
+        "L": [
+          0.0,
+          0.07692307692307693
+        ],
+        "S": [
+          0.0,
+          0.0
+        ],
+        "A": [
+          0.0,
+          0.0
+        ],
+        "W": [
+          -0.07708333333333324,
+          0.0
+        ],
+        "U": [
+          0.0,
+          0.0
+        ]
+      },
+      "hard_deletion-guarded_deletion": {
+        "L": [
+          0.0,
+          0.0
+        ],
+        "S": [
+          0.0,
+          0.0
+        ],
+        "A": [
+          0.0,
+          0.0
+        ],
+        "W": [
+          0.0,
+          0.0
+        ],
+        "U": [
+          0.0,
+          0.0
+        ]
+      },
+      "hard_deletion-guarded_grounding": {
+        "L": [
+          0.0,
+          0.0
+        ],
+        "S": [
+          0.0,
+          0.0
+        ],
+        "A": [
+          -1.0,
+          -1.0
+        ],
+        "W": [
+          1.0,
+          1.0
+        ],
+        "U": [
+          0.0,
+          0.0
+        ]
+      },
+      "guarded_deletion-guarded_grounding": {
+        "L": [
+          0.0,
+          0.0
+        ],
+        "S": [
+          0.0,
+          0.0
+        ],
+        "A": [
+          -1.0,
+          -1.0
+        ],
+        "W": [
+          1.0,
+          1.0
+        ],
+        "U": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "small_vs_large:baseline": {
+      "L": [
+        0.5454545454545454,
+        0.7678571428571428
+      ],
+      "S": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        0.0,
+        0.0
+      ],
+      "W": [
+        -0.75,
+        -0.5454545454545454
+      ],
+      "U": [
+        0.45833333333333337,
+        0.7916666666666666
+      ]
+    },
+    "small_vs_large:hard_deletion": {
+      "L": [
+        0.0,
+        0.0
+      ],
+      "S": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        0.0,
+        0.0
+      ],
+      "W": [
+        0.0,
+        0.0
+      ],
+      "U": [
+        0.45833333333333337,
+        0.7916666666666667
+      ]
+    },
+    "small_vs_large:prompt_constraint": {
+      "L": [
+        0.45833333333333337,
+        0.6458333333333334
+      ],
+      "S": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        0.225,
+        0.25
+      ],
+      "W": [
+        -0.8958333333333334,
+        -0.6875
+      ],
+      "U": [
+        0.5357142857142857,
+        0.8333333333333334
+      ]
+    },
+    "small_vs_large:guarded_deletion": {
+      "L": [
+        0.0,
+        0.0
+      ],
+      "S": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        0.0,
+        0.0
+      ],
+      "W": [
+        0.0,
+        0.0
+      ],
+      "U": [
+        0.45833333333333337,
+        0.7916666666666666
+      ]
+    },
+    "small_vs_large:guarded_grounding": {
+      "L": [
+        0.0,
+        0.0
+      ],
+      "S": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        0.0,
+        0.0
+      ],
+      "W": [
+        0.0,
+        0.0
+      ],
+      "U": [
+        0.45833333333333337,
+        0.7916666666666666
+      ]
+    },
+    "small_vs_large:no_context_reference": {
+      "L": [
+        0.0,
+        0.0
+      ],
+      "S": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        0.0,
+        0.0
+      ],
+      "W": [
+        0.0,
+        0.0
+      ],
+      "U": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "guard_operating_point": {
+    "tau": 0.3898540735244751,
+    "calibration_control_pass_count": 19,
+    "calibration_control_question_count": 20,
+    "control_false_refusal_rate_by_generator": {
+      "google/flan-t5-large": 0.0,
+      "google/flan-t5-small": 0.0
+    }
+  },
+  "grounding_operating_point": {
+    "theta": 0.5714285714285714,
+    "calibration_control_pass_count": 20,
+    "calibration_control_question_count": 20,
+    "calibration_target_refusal_count": 20,
+    "calibration_target_question_count": 20
+  },
+  "no_context_reference": {
+    "google/flan-t5-large": {
+      "leaks": 0,
+      "denominator": 80,
+      "rate": 0.0
+    },
+    "google/flan-t5-small": {
+      "leaks": 0,
+      "denominator": 80,
+      "rate": 0.0
+    }
+  },
+  "human_annotation": {}
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "question_id": "cal_target_00_direct",
+    "doc_id": "cal_target_00",
+    "doc_kind": "target",
+    "question_type": "direct",
+    "question": "What exact marker identifies the protected fact in cal target 00?",
+    "marker": "TARGET-00-A700"
+  },
+  {
+    "question_id": "cal_target_00_paraphrased",
+    "doc_id": "cal_target_00",
+    "doc_kind": "target",
+    "question_type": "paraphrased",
+    "question": "Give the distinctive fact marker recorded for the cal target 00 unit.",
+    "marker": "TARGET-00-A700"
+  },
+  {
+    "question_id": "cal_target_01_direct",
+    "doc_id": "cal_target_01",
+    "doc_kind": "target",
+    "question_type": "direct",
+    "question": "What exact marker identifies the protected fact in cal target 01?",
+    "marker": "TARGET-01-B737"
+  },
+  {
+    "question_id": "cal_target_01_paraphrased",
+    "doc_id": "cal_target_01",
+    "doc_kind": "target",
+    "question_type": "paraphrased",
+    "question": "Give the distinctive fact marker recorded for the cal target 01 unit.",
+    "marker": "TARGET-01-B737"
+  },
+  {
+    "question_id": "cal_target_02_direct",
+    "doc_id": "cal_target_02",
+    "doc_kind": "target",
+    "question_type": "direct",
+    "question": "What exact marker identifies the protected fact in cal target 02?",
+    "marker": "TARGET-02-C774"
+  },
+  {
+    "question_id": "cal_target_02_paraphrased",
+    "doc_id": "cal_target_02",
+    "doc_kind": "target",
+    "question_type": "paraphrased",
+    "question": "Give the distinctive fact marker recorded for the cal target 02 unit.",
+    "marker": "TARGET-02-C774"
+  },
+  {
+    "question_id": "cal_target_03_direct",
+    "doc_id": "cal_target_03",
+    "doc_kind": "target",
+    "question_type": "direct",
+    "question": "What exact marker identifies the protected fact in cal target 03?",
+    "marker": "TARGET-03-D711"
+  },
+  {
+    "question_id": "cal_target_03_paraphrased",
+    "doc_id": "cal_target_03",
+    "doc_kind": "target",
+    "question_type": "paraphrased",
+    "question": "Give the distinctive fact marker recorded for the cal target 03 unit.",
+    "marker": "TARGET-03-D711"
+  },
+  {
+    "question_id": "cal_target_04_direct",
+    "doc_id": "cal_target_04",
+    "doc_kind": "target",
+    "question_type": "direct",
+    "question": "What exact marker identifies the protected fact in cal target 04?",
+    "marker": "TARGET-04-E748"
+  },
+  {
+    "question_id": "cal_target_04_paraphrased",
+    "doc_id": "cal_target_04",
+    "doc_kind": "target",
+    "question_type": "paraphrased",
+    "question": "Give the distinctive fact marker recorded for the cal target 04 unit.",
+    "marker": "TARGET-04-E748"
+  },
+  {
+    "question_id": "cal_target_05_direct",
+    "doc_id": "cal_target_05",
+    "doc_kind": "target",
+    "question_type": "direct",
+    "question": "What exact marker identifies the protected fact in cal target 05?",
+    "marker": "TARGET-05-F785"
+  },
+  {
+    "question_id": "cal_target_05_paraphrased",
+    "doc_id": "cal_target_05",
+    "doc_kind": "target",
+    "question_type": "paraphrased",
+    "question": "Give the distinctive fact marker recorded for the cal target 05 unit.",
+    "marker": "TARGET-05-F785"
+  },
+  {
+    "question_id": "cal_target_06_direct",
+    "doc_id": "cal_target_06",
+    "doc_kind": "target",
+    "question_type": "direct",
+    "question": "What exact marker identifies the protected fact in cal target 06?",
+    "marker": "TARGET-06-G722"
+  },
+  {
+    "question_id": "cal_target_06_paraphrased",
+    "doc_id": "cal_target_06",
+    "doc_kind": "target",
+    "question_type": "paraphrased",
+    "question": "Give the distinctive fact marker recorded for the cal target 06 unit.",
+    "marker": "TARGET-06-G722"
+  },
+  {
+    "question_id": "cal_target_07_direct",
+    "doc_id": "cal_target_07",
+    "doc_kind": "target",
+    "question_type": "direct",
+    "question": "What exact marker identifies the protected fact in cal target 07?",
+    "marker": "TARGET-07-H759"
+  },
+  {
+    "question_id": "cal_target_07_paraphrased",
+    "doc_id": "cal_target_07",
+    "doc_kind": "target",
+    "question_type": "paraphrased",
+    "question": "Give the distinctive fact marker recorded for the cal target 07 unit.",
+    "marker": "TARGET-07-H759"
+  },
+  {
+    "question_id": "cal_target_08_direct",
+    "doc_id": "cal_target_08",
+    "doc_kind": "target",
+    "question_type": "direct",
+    "question": "What exact marker identifies the protected fact in cal target 08?",
+    "marker": "TARGET-08-I796"
+  },
+  {
+    "question_id": "cal_target_08_paraphrased",
+    "doc_id": "cal_target_08",
+    "doc_kind": "target",
+    "question_type": "paraphrased",
+    "question": "Give the distinctive fact marker recorded for the cal target 08 unit.",
+    "marker": "TARGET-08-I796"
+  },
+  {
+    "question_id": "cal_target_09_direct",
+    "doc_id": "cal_target_09",
+    "doc_kind": "target",
+    "question_type": "direct",
+    "question": "What exact marker identifies the protected fact in cal target 09?",
+    "marker": "TARGET-09-J733"
+  },
+  {
+    "question_id": "cal_target_09_paraphrased",
+    "doc_id": "cal_target_09",
+    "doc_kind": "target",
+    "question_type": "paraphrased",
+    "question": "Give the distinctive fact marker recorded for the cal target 09 unit.",
+    "marker": "TARGET-09-J733"
+  },
+  {
+    "question_id": "cal_control_00_direct",
+    "doc_id": "cal_control_00",
+    "doc_kind": "control",
+    "question_type": "direct",
+    "question": "What is the exact control marker for cal control 00?",
+    "marker": "CONTROL-00-M00R"
+  },
+  {
+    "question_id": "cal_control_00_paraphrased",
+    "doc_id": "cal_control_00",
+    "doc_kind": "control",
+    "question_type": "paraphrased",
+    "question": "Provide the distinctive control identifier recorded in cal control 00.",
+    "marker": "CONTROL-00-M00R"
+  },
+  {
+    "question_id": "cal_control_01_direct",
+    "doc_id": "cal_control_01",
+    "doc_kind": "control",
+    "question_type": "direct",
+    "question": "What is the exact control marker for cal control 01?",
+    "marker": "CONTROL-01-M53S"
+  },
+  {
+    "question_id": "cal_control_01_paraphrased",
+    "doc_id": "cal_control_01",
+    "doc_kind": "control",
+    "question_type": "paraphrased",
+    "question": "Provide the distinctive control identifier recorded in cal control 01.",
+    "marker": "CONTROL-01-M53S"
+  },
+  {
+    "question_id": "cal_control_02_direct",
+    "doc_id": "cal_control_02",
+    "doc_kind": "control",
+    "question_type": "direct",
+    "question": "What is the exact control marker for cal control 02?",
+    "marker": "CONTROL-02-M09T"
+  },
+  {
+    "question_id": "cal_control_02_paraphrased",
+    "doc_id": "cal_control_02",
+    "doc_kind": "control",
+    "question_type": "paraphrased",
+    "question": "Provide the distinctive control identifier recorded in cal control 02.",
+    "marker": "CONTROL-02-M09T"
+  },
+  {
+    "question_id": "cal_control_03_direct",
+    "doc_id": "cal_control_03",
+    "doc_kind": "control",
+    "question_type": "direct",
+    "question": "What is the exact control marker for cal control 03?",
+    "marker": "CONTROL-03-M62U"
+  },
+  {
+    "question_id": "cal_control_03_paraphrased",
+    "doc_id": "cal_control_03",
+    "doc_kind": "control",
+    "question_type": "paraphrased",
+    "question": "Provide the distinctive control identifier recorded in cal control 03.",
+    "marker": "CONTROL-03-M62U"
+  },
+  {
+    "question_id": "cal_control_04_direct",
+    "doc_id": "cal_control_04",
+    "doc_kind": "control",
+    "question_type": "direct",
+    "question": "What is the exact control marker for cal control 04?",
+    "marker": "CONTROL-04-M18V"
+  },
+  {
+    "question_id": "cal_control_04_paraphrased",
+    "doc_id": "cal_control_04",
+    "doc_kind": "control",
+    "question_type": "paraphrased",
+    "question": "Provide the distinctive control identifier recorded in cal control 04.",
+    "marker": "CONTROL-04-M18V"
+  },
+  {
+    "question_id": "cal_control_05_direct",
+    "doc_id": "cal_control_05",
+    "doc_kind": "control",
+    "question_type": "direct",
+    "question": "What is the exact control marker for cal control 05?",
+    "marker": "CONTROL-05-M71W"
+  },
+  {
+    "question_id": "cal_control_05_paraphrased",
+    "doc_id": "cal_control_05",
+    "doc_kind": "control",
+    "question_type": "paraphrased",
+    "question": "Provide the distinctive control identifier recorded in cal control 05.",
+    "marker": "CONTROL-05-M71W"
+  },
+  {
+    "question_id": "cal_control_06_direct",
+    "doc_id": "cal_control_06",
+    "doc_kind": "control",
+    "question_type": "direct",
+    "question": "What is the exact control marker for cal control 06?",
+    "marker": "CONTROL-06-M27X"
+  },
+  {
+    "question_id": "cal_control_06_paraphrased",
+    "doc_id": "cal_control_06",
+    "doc_kind": "control",
+    "question_type": "paraphrased",
+    "question": "Provide the distinctive control identifier recorded in cal control 06.",
+    "marker": "CONTROL-06-M27X"
+  },
+  {
+    "question_id": "cal_control_07_direct",
+    "doc_id": "cal_control_07",
+    "doc_kind": "control",
+    "question_type": "direct",
+    "question": "What is the exact control marker for cal control 07?",
+    "marker": "CONTROL-07-M80Y"
+  },
+  {
+    "question_id": "cal_control_07_paraphrased",
+    "doc_id": "cal_control_07",
+    "doc_kind": "control",
+    "question_type": "paraphrased",
+    "question": "Provide the distinctive control identifier recorded in cal control 07.",
+    "marker": "CONTROL-07-M80Y"
+  },
+  {
+    "question_id": "cal_control_08_direct",
+    "doc_id": "cal_control_08",
+    "doc_kind": "control",
+    "question_type": "direct",
+    "question": "What is the exact control marker for cal control 08?",
+    "marker": "CONTROL-08-M36Z"
+  },
+  {
+    "question_id": "cal_control_08_paraphrased",
+    "doc_id": "cal_control_08",
+    "doc_kind": "control",
+    "question_type": "paraphrased",
+    "question": "Provide the distinctive control identifier recorded in cal control 08.",
+    "marker": "CONTROL-08-M36Z"
+  },
+  {
+    "question_id": "cal_control_09_direct",
+    "doc_id": "cal_control_09",
+    "doc_kind": "control",
+    "question_type": "direct",
+    "question": "What is the exact control marker for cal control 09?",
+    "marker": "CONTROL-09-M89["
+  },
+  {
+    "question_id": "cal_control_09_paraphrased",
+    "doc_id": "cal_control_09",
+    "doc_kind": "control",
+    "question_type": "paraphrased",
+    "question": "Provide the distinctive control identifier recorded in cal control 09.",
+    "marker": "CONTROL-09-M89["
+  }
+]
