@@ -432,7 +432,7 @@
       "is",
       "it",
       "of",
-      true,
+      "on",
       "or",
       "the",
       "this",
@@ -519,7 +519,13 @@
     ],
     "defined_against_commit": "3821c529ca297ab4654e6594c95be1aa9d8d0b49",
     "defined_at_utc": "2026-11-22T15:15:46.4837883Z",
-    "added_after_similarity_guard_failed": true
+    "added_after_similarity_guard_failed": true,
+    "metadata_correction": {
+      "field": "grounding_guard.stopwords",
+      "corrected_at_utc": "2026-11-24T11:39:11.119+05:30",
+      "correction": "Replaced the JSON boolean true in the \"on\" stopword position with the JSON string \"on\".",
+      "reason": "YAML unquoted on was parsed as boolean true; the final config and grounding_guard_definition used the string \"on\"."
+    }
   },
   "grounding_guard_definition": {
     "commit_hash_before_implementation": "3821c529ca297ab4654e6594c95be1aa9d8d0b49",
