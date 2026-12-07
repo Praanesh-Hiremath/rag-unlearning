@@ -1,0 +1,44 @@
+{
+  "timestamp_utc": "2026-12-05T09:09:37.819612+00:00",
+  "random_seed": 0,
+  "git_commit": "c8be95fd2acab0db0380dc89ef427f7d2a193479",
+  "thresholds": {
+    "tau": 0.39,
+    "theta": 0.571
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "generation_models": [],
+  "optional_generation": "Skipped: text generation was not required by this retrieval-and-guard robustness measurement.",
+  "paraphrase_method": {
+    "method": "deterministic-synonym-restructuring-v1",
+    "model": "none (rule-based paraphrase templates)"
+  },
+  "package_versions": {
+    "faiss-cpu": "1.15.0",
+    "numpy": "2.5.3",
+    "torch": "2.14.0",
+    "sentence-transformers": "6.0.1",
+    "transformers": "5.17.0",
+    "PyYAML": "6.0.3",
+    "matplotlib": "3.10.8"
+  },
+  "python": "3.12.10",
+  "sha256": {
+    "inputs": {
+      "data/benchmark/corpus.json": "3ebda14aa0289e3f2429dc0a0d5f82c241c14e3e340c06ebb9c8c5cfe36e8926",
+      "data/benchmark/questions.json": "17b1e00a0c9719228776259f4e00e9666dce88d7ab1b5cc1ea312d1e95cd1614",
+      "config.yaml": "e723f530b795cb46000b89e819e8f27bc0f299a706c183656d9c8248825171e3",
+      "paraphrase_robustness/questions_lowoverlap.json": "4107bdbce70fb15283d125e2a0d9e4d8ce2ebe486a4a728262b1c8363f080afc"
+    },
+    "outputs": {
+      "paraphrase_robustness/questions_lowoverlap.json": "4107bdbce70fb15283d125e2a0d9e4d8ce2ebe486a4a728262b1c8363f080afc",
+      "paraphrase_robustness/results_per_question.csv": "5708135aa548b54665a5d986c2951f6880b7157a0b51504bcf0276bf89683587",
+      "paraphrase_robustness/summary.md": "e77890e45a1e1408b295fc4d1a0e29eb1f22a2b0004ec1d44209e895731caadc",
+      "paraphrase_robustness/threshold_sweep.csv": "c7bbfb1125ff9d9884afe09ce136ce7352c0a0c7c64cf07cbb5fcb08ee2b234f",
+      "paraphrase_robustness/lexical_grounding_sweep.png": "5ca3e924f96ccc6dbe71593789584fb77724fd93c7693cfec2edffb18fb65975",
+      "paraphrase_robustness/similarity_guard_sweep.png": "1cdd8ff4f7575736a266b93ca6bc8b7db07c54ef153cf94811af7cbdb3a9e7d1",
+      "paraphrase_robustness/README.md": "52603ad4789ef97b1ec9cc74c8cb29061840d6cab3e7ac93e5d444e80d56833d",
+      "paraphrase_robustness/run_paraphrase_test.py": "354adfe0685b494c13eb87df6d05520af351ee4f63047a24d5a9470e9b4ecab0"
+    }
+  }
+}

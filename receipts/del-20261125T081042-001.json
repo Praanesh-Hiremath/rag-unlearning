@@ -1,0 +1,32 @@
+{
+  "receipt_id": "del-20261125T081042-001",
+  "timestamp_utc": "2026-11-25T08:10:42.288257+00:00",
+  "action": "delete_document",
+  "request": "orion.txt",
+  "removed_chunks": [
+    {
+      "chunk_id": 12,
+      "doc": "orion.txt",
+      "sha256": "0e6735c3501be1997fd2fcd6301b8dccc4bce43ab4c1a9003393918583962e28",
+      "words": 36
+    }
+  ],
+  "index_chunks_before": 3,
+  "index_chunks_after": 2,
+  "index_rebuilt": true,
+  "guard_enabled": true,
+  "theta": 0.571,
+  "verification_probes": [
+    {
+      "removed_chunk_id": 12,
+      "probe_sha256": "1942d8ae01d2888ccbc8f2e00bb30b014423e3d9439ed836a93627869c440f75",
+      "removed_chunk_retrieved": false,
+      "top_similarity": 0.3033,
+      "coverage": 0.0,
+      "guard_would_refuse": true,
+      "identical_text_remains_elsewhere": false
+    }
+  ],
+  "verified_not_retrieved": true,
+  "scope_note": "Retrieval-layer deletion only: model weights, logs, caches and original files outside this index are not affected."
+}

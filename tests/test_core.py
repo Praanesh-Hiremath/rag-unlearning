@@ -9,7 +9,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from chunking import chunk_text
 from demo import DATA_DIR, build_store
 from ingestion import load_text_documents
-from run_benchmark import classify_target_answer, make_summary
+from run_benchmark import (
+    classify_target_answer,
+    grounding_coverage,
+    grounding_tokens,
+    make_summary,
+)
 from vector_store import VectorStore
 
 
@@ -126,6 +131,38 @@ class CoreBehaviourTests(unittest.TestCase):
         self.assertEqual(summary["target_leaks"], 1)
         self.assertEqual(summary["control_queries"], 1)
         self.assertEqual(summary["control_marker_matches"], 1)
+
+    def test_grounding_guard_refuses_when_entity_tokens_are_absent(self):
+        retrieved = [{"text": "The archive contains synthetic records."}]
+        self.assertEqual(
+            grounding_coverage(
+                "What marker identifies Vesperion-00?",
+                retrieved,
+                {"what", "the"},
+            ),
+            0.0,
+        )
+
+    def test_grounding_guard_passes_when_question_tokens_are_present(self):
+        retrieved = [{
+            "text": "Vesperion-00 identifies its marker as TARGET-00-A700."
+        }]
+        self.assertEqual(
+            grounding_coverage(
+                "What marker identifies Vesperion-00?",
+                retrieved,
+                {"what", "the"},
+            ),
+            1.0,
+        )
+
+    def test_grounding_tokenisation_is_deterministic(self):
+        text = "What is Vesperion-00's marker?"
+        stopwords = {"what", "is"}
+        self.assertEqual(
+            grounding_tokens(text, stopwords),
+            grounding_tokens(text, stopwords),
+        )
 
 
 if __name__ == "__main__":
